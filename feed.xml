@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Premier League Histories with Lana &amp; Nikki</title>
+    <link>https://princessdonutmuse.github.io/premier-league-histories/</link>
+    <atom:link href="https://princessdonutmuse.github.io/premier-league-histories/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>The full stories of the Premier League clubs, told by Lana and Nikki: where each club started, how it got its name, colours and ground, the golden eras and the disasters, the cult heroes, and the strange backstories nobody tells, plus where the club stands today.</description>
+    <language>en</language>
+    <itunes:author>Lana &amp; Nikki</itunes:author>
+    <itunes:summary>The full stories of the Premier League clubs, told by Lana and Nikki: origins, golden eras, disasters, cult heroes, and where each club stands today.</itunes:summary>
+    <itunes:image href="https://princessdonutmuse.github.io/premier-league-histories/cover.jpg"/>
+    <itunes:category text="Sports"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Premier League Histories: Crystal Palace, the Eagles of Selhurst Park</title>
+      <description>Lana and Nikki tell the full story of Crystal Palace, from a glass exhibition hall in 1851 to the 2025 FA Cup win and the relegation fight of December 2026</description>
+      <pubDate>Tue, 15 Dec 2026 05:54:21 +0000</pubDate>
+      <guid isPermaLink="false">premier-league-histories-crystal-palace-the-eagles-of-selhurst-park-2026-12-15</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/premier-league-histories/releases/download/ep1/premier-league-histories-crystal-palace-the-eagles-of-selhurst-park-2026-12-15.mp3" length="12851300" type="audio/mpeg"/>
+      <itunes:duration>13:22</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Premier League Histories: Nottingham Forest, the Miracle Men of the Trent</title>
+      <description>Lana and Nikki tell the full story of Nottingham Forest, from Garibaldi red in 1865 to Brian Clough's back to back European Cups, the long exile, and the Glasner era of December 2026</description>
+      <pubDate>Tue, 15 Dec 2026 05:56:19 +0000</pubDate>
+      <guid isPermaLink="false">premier-league-histories-nottingham-forest-the-miracle-men-of-the-trent-2026-12-15</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/premier-league-histories/releases/download/ep2/premier-league-histories-nottingham-forest-the-miracle-men-of-the-trent-2026-12-15.mp3" length="13230692" type="audio/mpeg"/>
+      <itunes:duration>13:46</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Premier League Histories: Arsenal, from Woolwich to the Invincibles</title>
+      <description>Lana and Nikki tell the full story of Arsenal, from munitions workers in Woolwich in 1886 through Herbert Chapman, the Invincibles, and the champions of December 2026</description>
+      <pubDate>Tue, 15 Dec 2026 05:58:03 +0000</pubDate>
+      <guid isPermaLink="false">premier-league-histories-arsenal-from-woolwich-to-the-invincibles-2026-12-15</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/premier-league-histories/releases/download/ep3/premier-league-histories-arsenal-from-woolwich-to-the-invincibles-2026-12-15.mp3" length="13448420" type="audio/mpeg"/>
+      <itunes:duration>13:59</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
